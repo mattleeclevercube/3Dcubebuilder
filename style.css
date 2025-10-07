@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Prevent scrollbars */
+    font-family: sans-serif;
+    background-color: #1a1a1a;
+}
+
+#scene-container {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+#ui-container {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#color-picker {
+    width: 40px;
+    height: 40px;
+    border: none;
+    padding: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: transparent;
+}
